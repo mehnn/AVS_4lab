@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Study modification of a Wokwi LCD stopwatch",
+  "editor": "wokwi",
+  "parts": [
+    {"type":"wokwi-arduino-uno","id":"uno","top":75,"left":20,"attrs":{}},
+    {"type":"wokwi-lcd1602","id":"lcd1","top":-200,"left":-70,"attrs":{"pins":"full","background":"blue","color":"white"}},
+    {"type":"wokwi-pushbutton","id":"start","top":125,"left":400,"attrs":{"color":"green","label":"START / STOP","key":"S"}},
+    {"type":"wokwi-pushbutton","id":"lap","top":245,"left":400,"attrs":{"color":"yellow","label":"LAP","key":"L"}},
+    {"type":"wokwi-pushbutton","id":"reset","top":365,"left":400,"attrs":{"color":"red","label":"RESET","key":"R"}}
+  ],
+  "connections": [
+    ["lcd1:VSS","uno:GND.1","black",[]],
+    ["lcd1:VDD","uno:5V","red",[]],
+    ["lcd1:RW","uno:GND.1","black",[]],
+    ["lcd1:RS","uno:7","orange",[]],
+    ["lcd1:E","uno:6","purple",[]],
+    ["lcd1:D4","uno:5","blue",[]],
+    ["lcd1:D5","uno:4","green",[]],
+    ["lcd1:D6","uno:3","yellow",[]],
+    ["lcd1:D7","uno:2","pink",[]],
+    ["lcd1:A","uno:5V","red",[]],
+    ["lcd1:K","uno:GND.1","black",[]],
+    ["start:1.l","uno:8","green",[]],
+    ["start:2.l","uno:GND.1","black",[]],
+    ["lap:1.l","uno:9","yellow",[]],
+    ["lap:2.l","uno:GND.1","black",[]],
+    ["reset:1.l","uno:10","red",[]],
+    ["reset:2.l","uno:GND.1","black",[]]
+  ],
+  "dependencies": {}
+}
